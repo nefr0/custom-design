@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "description": "Static anti-pattern scanner used by the custom-design skill.",
-  "license": "Apache-2.0",
+  "license": "SEE LICENSE IN LICENSE",
   "engines": {
     "node": ">=20"
   },
